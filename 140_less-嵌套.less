@@ -1,0 +1,15 @@
+.father {
+    color: red;
+    .son {
+        width: 200px;
+        a {
+            color: green;
+
+            // & 类似于 this ，并集生成排列 ，不会生成子集
+            // 应用： 配合hover 或 nth-child 使用
+            &:hover {
+                color: blue;
+            }
+        }
+    }
+}

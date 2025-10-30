@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            display: flex;
+
+            height: 300px;
+            border: 1px solid #000;;
+        }
+
+        .box div {
+            width: 200px;
+            height: 100px;
+            background-color: pink;
+        }
+
+        /* 弹性盒子主轴剩余空间分为 (1+2+3)=6份 */
+        /* child 1 占一份 */
+        /* 剩下以此类推 */
+        .box div:nth-child(1) {
+            flex:1;
+        }
+
+        .box div:nth-child(2) {
+            flex:2;
+        }
+
+        .box div:nth-child(3) {
+            flex:3;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+</body>
+</html>

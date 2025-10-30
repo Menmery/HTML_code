@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 1, 使用媒体查询，给不同视口的屏幕设置不同的THTML字号 */
+        /* @media (width:375px) {
+            html {
+                font-size: 37.5px;
+            }
+        }
+
+        @media (width:414px) {
+            html {
+                font-size: 41.4px;
+            }
+        }
+
+        @media (width:390px) {
+            html {
+                font-size: 39px;
+            }
+        } */
+
+        /* 2, 使用rem单位书写尺寸 */
+        .box {
+            width: 5rem;
+            height: 3rem;
+            background-color: pink;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+
+    <!-- 使用js文件代替媒体查询 -->
+    <script src="./flexible.js"></script>
+</body>
+</html>

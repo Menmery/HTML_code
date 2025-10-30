@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 300px;
+            height: 210px;
+            margin: 100px auto;
+            background-color: pink;
+            overflow: hidden;
+        }
+
+        .box img {
+            width: 100%;
+            height: 100%;
+
+            transition: all 1s;
+        }
+
+        .box:hover img {
+            /* 从左上角缩放 */
+            /* width: 200%; */
+            /* height: 200%; */
+
+            transform: scale(2);
+
+            /* x , y轴缩放倍数 */
+            transform: scale(2,4);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="./113_综合案例/images/4.jpg" alt="">
+    </div>
+</body>
+</html>

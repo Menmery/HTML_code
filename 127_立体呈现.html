@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cube {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin: 100px auto;
+            /* background-color: pink; */
+            transition: all 1s;
+
+            /* 父级添加transform-style : preserve-3d */
+            transform-style: preserve-3d;
+        }
+
+        .cube div {
+            /* 子级定位 */
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 200px;
+            height: 200px;
+        }
+
+        .cube:hover {
+            transform: rotateY(89deg);
+
+        }
+
+        .front {
+            background-color: orange;
+
+            /* 调整位置 */
+            transform: translateZ(100px);
+        }
+
+        .back {
+            background-color: skyblue;
+
+            transform: translateZ(-100px);
+        }
+    </style>
+</head>
+<body>
+    <div class="cube">
+        <div class="front"></div>
+        <div class="back"></div>
+    </div>
+</body>
+</html>

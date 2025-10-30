@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            border: 1px solid #000;
+        }
+        
+        /* 在块中 img会被当成文字处理 为了与文字基线对齐 图片底部会加空白 */
+        /* 哪个行内块占内容最大 就给谁加vertical-align */
+        img {
+            /* vertical-align: middle; */
+
+            /* vertical-align: top; */
+
+
+            /* 以下两个方法都可以消除底部空白效果 */
+            vertical-align: bottom;
+            /* display: block; */
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <img src="./2.jpg" alt="">
+        Menmery
+    </div>
+</body>
+</html>

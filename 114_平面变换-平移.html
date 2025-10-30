@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .father {
+            width: 500px;
+            height: 300px;
+            margin: 100px auto;
+            border: 1px solid #000;
+        }
+
+        .son {
+            width: 200px;
+            height: 100px;
+            background-color: pink;
+            transition: all 0.5s;
+        }
+
+        /* 鼠标移动到父级盒子 son改变 */
+        .father:hover .son {
+            /* transform:translate(x轴距离，y轴距离) */
+            transform: translate(200px,100px);
+
+            /* 百分比相对于自身 */
+            transform: translate(50%,100%);
+
+            /* 沿x */
+            transform: translate(100px);
+
+            /* 两个单独方向 */
+            transform: translateX(200px);
+            transform: translateY(100px);
+        }
+    </style>
+</head>
+<body>
+    <div class="father">
+        <div class="son"></div>
+    </div>
+</body>
+</html>
